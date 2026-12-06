@@ -1,6 +1,9 @@
 @import "tailwindcss";
 
 :root {
+  --font-display: "Archivo", system-ui, sans-serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
   --obsidian: #0e0e10;
   --charcoal: #17171b;
   --arch: #f4f3ef;
@@ -20,15 +23,15 @@ html {
 
 body {
   overflow-x: hidden;
-  font-family: var(--font-sans), system-ui, sans-serif;
+  font-family: var(--font-sans);
 }
 
 .font-display {
-  font-family: var(--font-display), system-ui, sans-serif;
+  font-family: var(--font-display);
 }
 
 .font-mono-tech {
-  font-family: var(--font-mono), monospace;
+  font-family: var(--font-mono);
 }
 
 @media (prefers-reduced-motion: reduce) {
