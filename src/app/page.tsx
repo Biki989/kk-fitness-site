@@ -100,41 +100,46 @@ export default function HomePage() {
 
   return (
     <div ref={rootRef}>
-      {/* SECTION A — CINEMATIC HERO */}
+      {/* SECTION A — CINEMATIC HERO WITH GYM VIDEO */}
       <section className="relative overflow-hidden border-b border-white/10 bg-[#0e0e10] py-20 md:py-32">
-        <div
-          className="pointer-events-none absolute inset-0 opacity-20"
-          style={{
-            backgroundImage:
-              "linear-gradient(to right, rgba(255,255,255,0.06) 1px, transparent 1px), linear-gradient(to bottom, rgba(255,255,255,0.06) 1px, transparent 1px)",
-            backgroundSize: "64px 64px",
-          }}
-        />
+        <video
+          autoPlay
+          loop
+          muted
+          playsInline
+          className="pointer-events-none absolute inset-0 h-full w-full object-cover opacity-35"
+        >
+          <source
+            src="https://videos.pexels.com/video-files/4761426/4761426-uhd_2560_1440_25fps.mp4"
+            type="video/mp4"
+          />
+        </video>
+        <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-[#0e0e10]/80 via-[#0e0e10]/65 to-[#0e0e10]" />
         <div className="relative mx-auto grid max-w-7xl items-end gap-12 px-5 md:grid-cols-12 md:px-10">
           <div className="md:col-span-8">
-            <p className="hero-reveal font-mono-tech mb-6 flex items-center gap-3 text-xs tracking-[0.2em] text-[#ff4b2b] uppercase">
-              <span className="inline-block h-2 w-2 rounded-full bg-[#ff4b2b]" />
+            <p className="hero-reveal font-mono-tech mb-6 flex items-center gap-3 text-xs tracking-[0.2em] text-[#38bdf8] uppercase">
+              <span className="inline-block h-2 w-2 rounded-full bg-[#ffb703]" />
               Dwaraka Nagar · Guwahati · 90 Silarai Path
             </p>
-            <h1 className="hero-reveal font-display text-[clamp(3.2rem,9vw,7.2rem)] leading-[0.86] font-black tracking-[-0.04em] text-[#f4f3ef] uppercase">
-              BUILT FOR <span className="text-[#ff4b2b]">IRON.</span>
+            <h1 className="hero-reveal font-display text-[clamp(3.2rem,9vw,7.2rem)] leading-[0.86] font-black tracking-[-0.04em] text-[#ffb703] uppercase">
+              BUILT FOR <span className="text-[#38bdf8]">IRON.</span>
               <br />
               FORGED IN GUWAHATI.
             </h1>
-            <p className="hero-reveal mt-8 max-w-xl text-base leading-relaxed text-[#9e9e98] md:text-lg">
+            <p className="hero-reveal mt-8 max-w-xl text-base leading-relaxed text-[#38bdf8] md:text-lg">
               KK Fitness Gym is a high-discipline training ground built for strength, hypertrophy,
               and real physical transformation—backed by heavy-duty equipment and hands-on floor coaching.
             </p>
             <div className="hero-reveal mt-10 flex flex-wrap gap-4">
               <Link
                 href="/contact"
-                className="font-mono-tech inline-flex items-center justify-center bg-[#ff4b2b] px-7 py-4 text-xs font-semibold tracking-[0.14em] text-white uppercase transition hover:bg-[#e03e20]"
+                className="font-mono-tech inline-flex items-center justify-center bg-[#ffb703] px-7 py-4 text-xs font-semibold tracking-[0.14em] text-[#0e0e10] uppercase transition hover:bg-[#f59e0b]"
               >
                 Book a Free Trial
               </Link>
               <Link
                 href="/programs"
-                className="font-mono-tech inline-flex items-center justify-center border border-white/20 px-7 py-4 text-xs font-semibold tracking-[0.14em] text-[#f4f3ef] uppercase transition hover:border-white"
+                className="font-mono-tech inline-flex items-center justify-center border border-[#38bdf8]/60 px-7 py-4 text-xs font-semibold tracking-[0.14em] text-[#38bdf8] uppercase transition hover:border-[#38bdf8]"
               >
                 Explore Training
               </Link>
