@@ -109,10 +109,7 @@ export default function HomePage() {
           playsInline
           className="pointer-events-none absolute inset-0 h-full w-full object-cover opacity-35"
         >
-          <source
-            src="https://videos.pexels.com/video-files/4761426/4761426-uhd_2560_1440_25fps.mp4"
-            type="video/mp4"
-          />
+          <source src="/hero.mp4" type="video/mp4" />
         </video>
         <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-[#0e0e10]/80 via-[#0e0e10]/65 to-[#0e0e10]" />
         <div className="relative mx-auto grid max-w-7xl items-end gap-12 px-5 md:grid-cols-12 md:px-10">
