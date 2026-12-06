@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import Link from "next/link";
 import { useEffect, useRef } from "react";
@@ -115,10 +115,10 @@ export default function HomePage() {
         <div className="relative mx-auto grid max-w-7xl items-end gap-12 px-5 md:grid-cols-12 md:px-10">
           <div className="md:col-span-8">
             <p className="hero-reveal font-mono-tech mb-6 flex items-center gap-3 text-xs tracking-[0.2em] text-[#38bdf8] uppercase">
-              <span className="inline-block h-2 w-2 rounded-full bg-[#ffb703]" />
+              <span className="inline-block h-2 w-2 rounded-full bg-[#EC4899]" />
               Dwaraka Nagar · Guwahati · 90 Silarai Path
             </p>
-            <h1 className="hero-reveal font-display text-[clamp(3.2rem,9vw,7.2rem)] leading-[0.86] font-black tracking-[-0.04em] text-[#ffb703] uppercase">
+            <h1 className="hero-reveal font-display text-[clamp(3.2rem,9vw,7.2rem)] leading-[0.86] font-black tracking-[-0.04em] text-[#EC4899] uppercase">
               BUILT FOR <span className="text-[#38bdf8]">IRON.</span>
               <br />
               FORGED IN GUWAHATI.
@@ -130,7 +130,7 @@ export default function HomePage() {
             <div className="hero-reveal mt-10 flex flex-wrap gap-4">
               <Link
                 href="/contact"
-                className="font-mono-tech inline-flex items-center justify-center bg-[#ffb703] px-7 py-4 text-xs font-semibold tracking-[0.14em] text-[#0e0e10] uppercase transition hover:bg-[#f59e0b]"
+                className="font-mono-tech inline-flex items-center justify-center bg-[#EC4899] px-7 py-4 text-xs font-semibold tracking-[0.14em] text-[#0e0e10] uppercase transition hover:bg-[#db2777]"
               >
                 Book a Free Trial
               </Link>
