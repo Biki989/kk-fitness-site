@@ -3,163 +3,140 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>KK Fitness Gym — Guwahati | Strength, Conditioning & Transformation</title>
-  <meta name="description" content="KK Fitness Gym in Dwaraka Nagar, Guwahati. Strength training, functional conditioning, and personal coaching." />
+  <title>KK FITNESS GYM — Dwaraka Nagar, Guwahati</title>
+  <meta name="description" content="KK Fitness Gym in Dwaraka Nagar, Guwahati. Strength, hypertrophy, conditioning, and personal coaching." />
+  <link rel="icon" href="assets/logo.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg: #0b0b0e;
-      --surface: #141419;
-      --surface-2: #1c1c24;
-      --crimson: #e11d48;
-      --crimson-glow: rgba(225, 29, 72, 0.28);
-      --gold: #f59e0b;
-      --text: #f8fafc;
-      --muted: #94a3b8;
-      --border: rgba(255, 255, 255, 0.09);
-      --display: "Bebas Neue", sans-serif;
+      --obsidian: #111111;
+      --charcoal: #1c1c1c;
+      --arch: #f4f3ef;
+      --concrete: #a3a39f;
+      --concrete-dark: #5c5c58;
+      --vermilion: #ff4b2b;
+      --vermilion-ink: #c9341a;
+      --line-dark: rgba(244, 243, 239, 0.14);
+      --line-light: rgba(17, 17, 17, 0.14);
+      --display: "Archivo", sans-serif;
       --sans: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+      --mono: "JetBrains Mono", monospace;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; }
-    body {
-      background: var(--bg);
-      color: var(--text);
-      font-family: var(--sans);
-      line-height: 1.6;
-      overflow-x: hidden;
-    }
+    html { scroll-behavior: smooth; background: var(--obsidian); color: var(--arch); }
+    body { font-family: var(--sans); line-height: 1.6; overflow-x: hidden; -webkit-font-smoothing: antialiased; }
     a { color: inherit; text-decoration: none; }
-    .container { max-width: 1180px; margin: 0 auto; padding: 0 24px; }
+    .container { max-width: 1240px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 48px); }
+    .mono { font-family: var(--mono); font-size: 0.75rem; letter-spacing: 0.12em; text-transform: uppercase; }
 
-    /* Navbar */
+    /* Header */
     header {
       position: sticky; top: 0; z-index: 50;
-      background: rgba(11, 11, 14, 0.85);
+      background: rgba(17, 17, 17, 0.9);
       backdrop-filter: blur(12px);
-      border-bottom: 1px solid var(--border);
+      border-bottom: 1px solid var(--line-dark);
     }
-    .nav {
-      display: flex; align-items: center; justify-content: space-between;
-      height: 74px;
+    .nav { display: flex; align-items: center; justify-content: space-between; height: 72px; }
+    .brand { display: flex; align-items: center; gap: 14px; }
+    .brand-logo {
+      width: 44px; height: 44px; border-radius: 8px; object-fit: cover;
+      border: 1px solid rgba(255, 75, 43, 0.5);
     }
-    .brand { display: flex; align-items: center; gap: 12px; }
-    .brand-text { display: flex; flex-direction: column; line-height: 1; }
-    .brand-name { font-family: var(--display); font-size: 1.7rem; letter-spacing: 0.06em; }
-    .brand-sub { font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.2em; color: var(--crimson); font-weight: 700; }
-    .nav-links { display: flex; gap: 28px; font-size: 0.9rem; font-weight: 500; color: var(--muted); }
-    .nav-links a:hover { color: var(--text); }
+    .brand-name { font-family: var(--display); font-weight: 800; font-size: 1.15rem; letter-spacing: -0.02em; }
+    .brand-loc { display: block; color: var(--concrete); font-size: 0.68rem; }
+    .nav-links { display: flex; gap: 32px; color: var(--concrete); }
+    .nav-links a { transition: color 0.2s; }
+    .nav-links a:hover { color: var(--arch); }
     .btn {
       display: inline-flex; align-items: center; justify-content: center; gap: 8px;
-      padding: 12px 24px; border-radius: 8px; font-weight: 600; font-size: 0.92rem;
-      transition: transform 0.2s, box-shadow 0.2s, background 0.2s;
-      cursor: pointer; border: none;
+      padding: 12px 22px; font-family: var(--mono); font-size: 0.75rem; font-weight: 600;
+      letter-spacing: 0.1em; text-transform: uppercase; border-radius: 4px;
+      transition: all 0.2s; cursor: pointer;
     }
-    .btn-primary {
-      background: linear-gradient(135deg, var(--crimson), #be123c);
-      color: #fff;
-      box-shadow: 0 8px 24px var(--crimson-glow);
-    }
-    .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 12px 30px rgba(225, 29, 72, 0.42); }
-    .btn-outline {
-      border: 1px solid var(--border); background: var(--surface); color: var(--text);
-    }
-    .btn-outline:hover { border-color: var(--crimson); background: var(--surface-2); }
+    .btn-signal { background: var(--vermilion); color: #fff; border: 1px solid var(--vermilion); }
+    .btn-signal:hover { background: #e03e20; transform: translateY(-1px); }
+    .btn-ghost { background: transparent; color: var(--arch); border: 1px solid var(--line-dark); }
+    .btn-ghost:hover { border-color: var(--arch); }
+    .btn-dark { background: var(--obsidian); color: var(--arch); border: 1px solid var(--obsidian); }
+    .btn-dark:hover { background: #292929; }
 
     /* Hero */
     .hero {
-      position: relative;
-      padding: 96px 0 84px;
+      padding: clamp(64px, 10vw, 120px) 0;
+      border-bottom: 1px solid var(--line-dark);
       background:
-        radial-gradient(circle at 80% 20%, rgba(225, 29, 72, 0.18), transparent 45%),
-        radial-gradient(circle at 15% 80%, rgba(245, 158, 11, 0.1), transparent 40%);
-      border-bottom: 1px solid var(--border);
+        linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+      background-size: 64px 64px;
     }
-    .hero-grid {
-      display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 48px; align-items: center;
-    }
-    .badge {
-      display: inline-flex; align-items: center; gap: 8px;
-      padding: 6px 14px; border-radius: 999px;
-      background: rgba(225, 29, 72, 0.12); border: 1px solid rgba(225, 29, 72, 0.35);
-      color: #fda4af; font-size: 0.78rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase;
-      margin-bottom: 20px;
-    }
+    .hero-grid { display: grid; grid-template-columns: 1.35fr 0.65fr; gap: 48px; align-items: end; }
+    .eyebrow { color: var(--vermilion); margin-bottom: 20px; display: flex; align-items: center; gap: 10px; }
+    .eyebrow::before { content: ""; width: 8px; height: 8px; background: var(--vermilion); border-radius: 50%; display: inline-block; }
     h1 {
-      font-family: var(--display);
-      font-size: clamp(3.4rem, 7vw, 5.6rem);
-      line-height: 0.95; letter-spacing: 0.02em; margin-bottom: 20px;
+      font-family: var(--display); font-weight: 900;
+      font-size: clamp(3.2rem, 8.2vw, 6.8rem);
+      line-height: 0.88; letter-spacing: -0.04em; text-transform: uppercase;
+      margin-bottom: 28px;
     }
-    h1 span { color: var(--crimson); }
-    .hero p { color: var(--muted); font-size: 1.08rem; max-width: 540px; margin-bottom: 32px; }
-    .hero-cta { display: flex; flex-wrap: wrap; gap: 14px; }
-    .logo-showcase {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 20px;
-      padding: 40px;
-      text-align: center;
-      position: relative;
-      overflow: hidden;
-    }
-    .logo-showcase::before {
-      content: ""; position: absolute; inset: 0;
-      background: radial-gradient(circle at center, rgba(225, 29, 72, 0.14), transparent 70%);
-      pointer-events: none;
-    }
-    .stats-row {
-      display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 28px;
-      padding-top: 24px; border-top: 1px solid var(--border);
-    }
-    .stat-num { font-family: var(--display); font-size: 2rem; color: var(--gold); line-height: 1; }
-    .stat-label { font-size: 0.75rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.08em; }
+    h1 span { color: var(--vermilion); }
+    .hero-lead { color: var(--concrete); font-size: 1.1rem; max-width: 540px; margin-bottom: 36px; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
 
-    /* Sections */
-    section { padding: 80px 0; }
-    .sec-head { margin-bottom: 44px; }
-    .sec-eyebrow { color: var(--crimson); font-size: 0.78rem; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; margin-bottom: 8px; }
-    .sec-title { font-family: var(--display); font-size: clamp(2.2rem, 4vw, 3.2rem); letter-spacing: 0.03em; }
-    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
-    .card {
-      background: var(--surface); border: 1px solid var(--border); border-radius: 16px;
-      padding: 28px; transition: border-color 0.2s, transform 0.2s;
+    .brand-plate {
+      background: var(--charcoal); border: 1px solid var(--line-dark); border-radius: 8px;
+      padding: 28px; display: flex; flex-direction: column; gap: 20px;
     }
-    .card:hover { border-color: rgba(225, 29, 72, 0.5); transform: translateY(-4px); }
-    .card-icon {
-      width: 44px; height: 44px; border-radius: 10px;
-      background: rgba(225, 29, 72, 0.15); color: var(--crimson);
-      display: grid; place-items: center; font-family: var(--display); font-size: 1.4rem;
-      margin-bottom: 18px;
+    .plate-top { display: flex; align-items: center; gap: 18px; }
+    .plate-logo {
+      width: 84px; height: 84px; border-radius: 12px; object-fit: cover;
+      border: 2px solid var(--vermilion);
     }
-    .card h3 { font-size: 1.15rem; margin-bottom: 10px; }
-    .card p { color: var(--muted); font-size: 0.94rem; }
+    .plate-meta { border-top: 1px solid var(--line-dark); padding-top: 16px; display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .plate-label { color: var(--concrete); font-size: 0.68rem; }
+    .plate-val { font-family: var(--display); font-weight: 700; font-size: 1.15rem; margin-top: 2px; }
 
-    /* Plans */
-    .plan-price { font-family: var(--display); font-size: 2.6rem; color: var(--text); margin: 12px 0; }
-    .plan-price span { font-family: var(--sans); font-size: 0.9rem; color: var(--muted); font-weight: 400; }
-    .plan-list { list-style: none; margin: 18px 0 24px; display: flex; flex-direction: column; gap: 10px; color: var(--muted); font-size: 0.9rem; }
-    .plan-list li::before { content: "✓ "; color: var(--crimson); font-weight: 700; }
-    .card.featured { border-color: var(--crimson); background: linear-gradient(180deg, rgba(225, 29, 72, 0.09), var(--surface)); }
+    /* Architectural Light Section */
+    .sec-light { background: var(--arch); color: var(--obsidian); padding: clamp(72px, 9vw, 112px) 0; }
+    .sec-dark { background: var(--obsidian); color: var(--arch); padding: clamp(72px, 9vw, 112px) 0; border-top: 1px solid var(--line-dark); }
+    .sec-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; margin-bottom: 48px; padding-bottom: 24px; border-bottom: 1px solid currentColor; border-color: var(--line-light); }
+    .sec-dark .sec-head { border-color: var(--line-dark); }
+    .sec-title { font-family: var(--display); font-weight: 800; font-size: clamp(2.2rem, 5vw, 3.8rem); line-height: 0.95; letter-spacing: -0.03em; text-transform: uppercase; }
 
-    /* Contact */
-    .contact-box {
-      background: var(--surface); border: 1px solid var(--border); border-radius: 20px;
-      padding: 40px; display: grid; grid-template-columns: 1fr 1fr; gap: 36px; align-items: center;
-    }
-    .info-list { display: flex; flex-direction: column; gap: 16px; margin-top: 20px; }
-    .info-item strong { display: block; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.12em; color: var(--crimson); }
-    .info-item span { color: var(--muted); font-size: 0.98rem; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--line-light); border: 1px solid var(--line-light); }
+    .cell { background: var(--arch); padding: 36px 28px; display: flex; flex-direction: column; justify-content: space-between; gap: 24px; }
+    .cell-num { color: var(--vermilion-ink); font-weight: 600; }
+    .cell h3 { font-family: var(--display); font-weight: 800; font-size: 1.5rem; letter-spacing: -0.02em; margin-bottom: 10px; text-transform: uppercase; }
+    .cell p { color: var(--concrete-dark); font-size: 0.95rem; }
 
-    footer {
-      border-top: 1px solid var(--border); padding: 28px 0;
-      text-align: center; color: var(--muted); font-size: 0.85rem;
+    /* Plans on Dark */
+    .plans-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+    .plan {
+      background: var(--charcoal); border: 1px solid var(--line-dark); border-radius: 6px;
+      padding: 32px; display: flex; flex-direction: column; justify-content: space-between;
     }
+    .plan.featured { border-color: var(--vermilion); position: relative; }
+    .plan-tag { position: absolute; top: -11px; right: 20px; background: var(--vermilion); color: #fff; padding: 3px 10px; border-radius: 3px; }
+    .plan-price { font-family: var(--display); font-weight: 900; font-size: 3rem; letter-spacing: -0.03em; margin: 16px 0; }
+    .plan-price span { font-family: var(--mono); font-size: 0.75rem; color: var(--concrete); font-weight: 400; }
+    .plan-list { list-style: none; display: flex; flex-direction: column; gap: 12px; margin-bottom: 28px; color: var(--concrete); font-size: 0.92rem; }
+    .plan-list li { padding-left: 18px; position: relative; }
+    .plan-list li::before { content: "→"; position: absolute; left: 0; color: var(--vermilion); }
+
+    /* Visit */
+    .visit-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 48px; align-items: center; }
+    .kv-list { border-top: 1px solid var(--line-light); margin-top: 28px; }
+    .kv-row { display: grid; grid-template-columns: 140px 1fr; padding: 16px 0; border-bottom: 1px solid var(--line-light); gap: 16px; }
+    .kv-k { color: var(--concrete-dark); }
+    .kv-v { font-weight: 500; }
+
+    footer { border-top: 1px solid var(--line-dark); padding: 28px 0; color: var(--concrete); display: flex; justify-content: space-between; align-items: center; }
 
     @media (max-width: 900px) {
-      .hero-grid, .grid-3, .contact-box { grid-template-columns: 1fr; }
+      .hero-grid, .grid-3, .plans-grid, .visit-grid { grid-template-columns: 1fr; }
       .nav-links { display: none; }
+      .sec-head { flex-direction: column; align-items: flex-start; }
     }
   </style>
 </head>
@@ -167,22 +144,18 @@
   <header>
     <div class="container nav">
       <a href="#" class="brand">
-        <svg width="42" height="42" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="KK Fitness Gym Logo">
-          <rect width="64" height="64" rx="14" fill="#141419" stroke="#E11D48" stroke-width="2.5"/>
-          <path d="M16 18V46M16 32L28 18M21 27L29 46" stroke="#F8FAFC" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-          <path d="M36 18V46M36 32L48 18M41 27L49 46" stroke="#E11D48" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-        </svg>
-        <div class="brand-text">
-          <span class="brand-name">KK FITNESS</span>
-          <span class="brand-sub">Guwahati · Est. Strength</span>
+        <img src="assets/logo.jpg" alt="KK Fitness Gym Logo" class="brand-logo" />
+        <div>
+          <span class="brand-name">KK FITNESS GYM</span>
+          <span class="mono brand-loc">Dwaraka Nagar · Guwahati</span>
         </div>
       </a>
-      <nav class="nav-links">
-        <a href="#programs">Programs</a>
-        <a href="#membership">Membership</a>
-        <a href="#visit">Visit Us</a>
+      <nav class="nav-links mono">
+        <a href="#disciplines">01 / Training</a>
+        <a href="#membership">02 / Plans</a>
+        <a href="#visit">03 / Location</a>
       </nav>
-      <a href="https://www.instagram.com/kkfitnessfit.ghy" target="_blank" rel="noopener" class="btn btn-primary">Follow @kkfitnessfit.ghy</a>
+      <a href="https://www.instagram.com/kkfitnessfit.ghy" target="_blank" rel="noopener" class="btn btn-signal">Instagram @kkfitnessfit.ghy</a>
     </div>
   </header>
 
@@ -190,133 +163,156 @@
     <section class="hero">
       <div class="container hero-grid">
         <div>
-          <div class="badge">Dwaraka Nagar · Guwahati</div>
-          <h1>FORGE YOUR <span>STRENGTH.</span> OWN EVERY REP.</h1>
-          <p>KK Fitness Gym is Guwahati's high-energy training ground for strength, hypertrophy, fat loss, and athletic conditioning—backed by dedicated floor coaches and heavy-duty iron.</p>
-          <div class="hero-cta">
-            <a href="#membership" class="btn btn-primary">View Membership Plans</a>
-            <a href="#visit" class="btn btn-outline">Book a Free Trial</a>
+          <div class="mono eyebrow">Guwahati · 90 Silarai Path</div>
+          <h1>BUILT FOR <span>IRON.</span><br />ENGINEERED FOR RESULTS.</h1>
+          <p class="hero-lead">KK Fitness Gym is Dwaraka Nagar's dedicated strength and conditioning floor—combining heavy-duty free weights, structured hypertrophy, and hands-on coaching.</p>
+          <div class="hero-actions">
+            <a href="#membership" class="btn btn-signal">View Membership Plans</a>
+            <a href="#visit" class="btn btn-ghost">Visit The Floor</a>
           </div>
         </div>
-        <div class="logo-showcase">
-          <svg width="120" height="120" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" style="margin:0 auto 16px;display:block">
-            <rect width="64" height="64" rx="16" fill="#0B0B0E" stroke="#E11D48" stroke-width="2.5"/>
-            <path d="M16 18V46M16 32L28 18M21 27L29 46" stroke="#F8FAFC" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
-            <path d="M36 18V46M36 32L48 18M41 27L49 46" stroke="#E11D48" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
-          </svg>
-          <h2 style="font-family:var(--display);font-size:2rem;letter-spacing:0.06em;">KK FITNESS GYM</h2>
-          <p style="color:var(--muted);font-size:0.88rem;margin:4px auto 0;">@kkfitnessfit.ghy</p>
-          <div class="stats-row">
-            <div><div class="stat-num">6AM–10PM</div><div class="stat-label">Mon – Sat</div></div>
-            <div><div class="stat-num">100%</div><div class="stat-label">Pro Gear</div></div>
-            <div><div class="stat-num">1-ON-1</div><div class="stat-label">Coaching</div></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="programs">
-      <div class="container">
-        <div class="sec-head">
-          <div class="sec-eyebrow">Training Disciplines</div>
-          <h2 class="sec-title">BUILT FOR REAL RESULTS</h2>
-        </div>
-        <div class="grid-3">
-          <div class="card">
-            <div class="card-icon">01</div>
-            <h3>Strength & Hypertrophy</h3>
-            <p>Full-range free weights, squat racks, Olympic barbells, and plate-loaded machines designed for progressive overload.</p>
-          </div>
-          <div class="card">
-            <div class="card-icon">02</div>
-            <h3>Fat Loss & Conditioning</h3>
-            <p>Structured HIIT, metabolic circuits, and cardio conditioning tailored to burn fat while preserving lean muscle.</p>
-          </div>
-          <div class="card">
-            <div class="card-icon">03</div>
-            <h3>Personal Transformation</h3>
-            <p>Dedicated 1-on-1 coaching, form correction, and practical nutrition guidance to hit your physique goals faster.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="membership" style="background:rgba(255,255,255,0.015);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
-      <div class="container">
-        <div class="sec-head">
-          <div class="sec-eyebrow">Membership</div>
-          <h2 class="sec-title">SIMPLE, TRANSPARENT PLANS</h2>
-        </div>
-        <div class="grid-3">
-          <div class="card">
-            <h3>Monthly Pass</h3>
-            <div class="plan-price">₹1,500 <span>/ month</span></div>
-            <ul class="plan-list">
-              <li>Full gym floor access</li>
-              <li>Cardio & strength zones</li>
-              <li>General trainer guidance</li>
-            </ul>
-            <a href="#visit" class="btn btn-outline" style="width:100%">Get Started</a>
-          </div>
-          <div class="card featured">
-            <h3>Quarterly Transformation</h3>
-            <div class="plan-price">₹3,999 <span>/ 3 months</span></div>
-            <ul class="plan-list">
-              <li>Full gym & functional access</li>
-              <li>Custom workout split</li>
-              <li>Monthly body composition check</li>
-            </ul>
-            <a href="#visit" class="btn btn-primary" style="width:100%">Most Popular</a>
-          </div>
-          <div class="card">
-            <h3>Annual Elite</h3>
-            <div class="plan-price">₹12,999 <span>/ year</span></div>
-            <ul class="plan-list">
-              <li>Unlimited 12-month access</li>
-              <li>Priority personal training rates</li>
-              <li>Nutrition & supplement roadmap</li>
-            </ul>
-            <a href="#visit" class="btn btn-outline" style="width:100%">Join Annual</a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="visit">
-      <div class="container">
-        <div class="contact-box">
-          <div>
-            <div class="sec-eyebrow">Visit The Gym</div>
-            <h2 class="sec-title">START YOUR TRIAL TODAY</h2>
-            <p style="color:var(--muted);margin-top:8px;">Drop by our Dwaraka Nagar floor or message us on Instagram to schedule your first session.</p>
-            <div class="info-list">
-              <div class="info-item">
-                <strong>Address</strong>
-                <span>90, Silarai Path, Dwaraka Nagar, Bormotoria, Guwahati, Assam – 781022</span>
-              </div>
-              <div class="info-item">
-                <strong>Hours</strong>
-                <span>Monday – Saturday: 6:00 AM – 10:00 PM · Sunday: Closed</span>
-              </div>
-              <div class="info-item">
-                <strong>Instagram</strong>
-                <span>@kkfitnessfit.ghy</span>
-              </div>
+        <div class="brand-plate">
+          <div class="plate-top">
+            <img src="assets/logo.jpg" alt="KK Fitness Gym Official Logo" class="plate-logo" />
+            <div>
+              <div class="mono" style="color:var(--vermilion)">OFFICIAL MARK</div>
+              <div style="font-family:var(--display);font-weight:800;font-size:1.4rem;">KK FITNESS</div>
+              <div class="mono" style="color:var(--concrete);font-size:0.7rem;">@kkfitnessfit.ghy</div>
             </div>
           </div>
-          <div style="text-align:center;background:var(--surface-2);padding:36px;border-radius:16px;border:1px solid var(--border);">
-            <h3 style="font-family:var(--display);font-size:2rem;letter-spacing:0.04em;margin-bottom:10px;">READY TO TRAIN?</h3>
-            <p style="color:var(--muted);font-size:0.92rem;margin-bottom:24px;">DM us on Instagram for today's trial slot & membership offers.</p>
-            <a href="https://www.instagram.com/kkfitnessfit.ghy" target="_blank" rel="noopener" class="btn btn-primary" style="width:100%;">Message @kkfitnessfit.ghy</a>
+          <div class="plate-meta">
+            <div>
+              <div class="mono plate-label">HOURS</div>
+              <div class="plate-val">06:00 – 22:00</div>
+            </div>
+            <div>
+              <div class="mono plate-label">SCHEDULE</div>
+              <div class="plate-val">MON – SAT</div>
+            </div>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="disciplines" class="sec-light">
+      <div class="container">
+        <div class="sec-head">
+          <div>
+            <div class="mono" style="color:var(--vermilion-ink);margin-bottom:8px;">01 / DISCIPLINES</div>
+            <h2 class="sec-title">TRAINING ARCHITECTURE</h2>
+          </div>
+          <p style="max-width:360px;color:var(--concrete-dark);font-size:0.95rem;">Every square foot is laid out for progressive overload, metabolic conditioning, and measurable transformation.</p>
+        </div>
+        <div class="grid-3">
+          <div class="cell">
+            <div class="mono cell-num">01 — STRENGTH</div>
+            <div>
+              <h3>Strength & Hypertrophy</h3>
+              <p>Olympic barbells, squat racks, dumbbells, and plate-loaded machines built for serious compound lifts.</p>
+            </div>
+          </div>
+          <div class="cell">
+            <div class="mono cell-num">02 — CONDITIONING</div>
+            <div>
+              <h3>Fat Loss & HIIT</h3>
+              <p>High-output metabolic circuits and cardio programming designed to strip body fat while keeping muscle.</p>
+            </div>
+          </div>
+          <div class="cell">
+            <div class="mono cell-num">03 — COACHING</div>
+            <div>
+              <h3>1-on-1 Transformation</h3>
+              <p>Dedicated floor trainers guiding form, split design, and sustainable nutrition for real-world results.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="membership" class="sec-dark">
+      <div class="container">
+        <div class="sec-head">
+          <div>
+            <div class="mono" style="color:var(--vermilion);margin-bottom:8px;">02 / MEMBERSHIP</div>
+            <h2 class="sec-title">TRANSPARENT PLANS</h2>
+          </div>
+        </div>
+        <div class="plans-grid">
+          <div class="plan">
+            <div>
+              <div class="mono" style="color:var(--concrete)">MONTHLY PASS</div>
+              <div class="plan-price">₹1,500 <span>/ MO</span></div>
+              <ul class="plan-list">
+                <li>Full strength & cardio floor access</li>
+                <li>General floor trainer guidance</li>
+                <li>Morning & evening flexibility</li>
+              </ul>
+            </div>
+            <a href="#visit" class="btn btn-ghost" style="width:100%">Start Monthly</a>
+          </div>
+          <div class="plan featured">
+            <span class="mono plan-tag">MOST POPULAR</span>
+            <div>
+              <div class="mono" style="color:var(--vermilion)">QUARTERLY TRANSFORMATION</div>
+              <div class="plan-price">₹3,999 <span>/ 3 MO</span></div>
+              <ul class="plan-list">
+                <li>Full gym & functional zone access</li>
+                <li>Custom workout split & tracking</li>
+                <li>Monthly body composition check</li>
+              </ul>
+            </div>
+            <a href="#visit" class="btn btn-signal" style="width:100%">Join Quarterly</a>
+          </div>
+          <div class="plan">
+            <div>
+              <div class="mono" style="color:var(--concrete)">ANNUAL ELITE</div>
+              <div class="plan-price">₹12,999 <span>/ YR</span></div>
+              <ul class="plan-list">
+                <li>12 months unlimited access</li>
+                <li>Priority personal training rates</li>
+                <li>Nutrition & supplement roadmap</li>
+              </ul>
+            </div>
+            <a href="#visit" class="btn btn-ghost" style="width:100%">Go Annual</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="visit" class="sec-light">
+      <div class="container visit-grid">
+        <div>
+          <div class="mono" style="color:var(--vermilion-ink);margin-bottom:8px;">03 / LOCATION</div>
+          <h2 class="sec-title">VISIT THE GYM</h2>
+          <div class="kv-list">
+            <div class="kv-row">
+              <div class="mono kv-k">ADDRESS</div>
+              <div class="kv-v">90, Silarai Path, Dwaraka Nagar, Bormotoria, Guwahati, Assam – 781022</div>
+            </div>
+            <div class="kv-row">
+              <div class="mono kv-k">HOURS</div>
+              <div class="kv-v">Monday – Saturday, 6:00 AM – 10:00 PM (Sunday Closed)</div>
+            </div>
+            <div class="kv-row">
+              <div class="mono kv-k">INSTAGRAM</div>
+              <div class="kv-v">@kkfitnessfit.ghy</div>
+            </div>
+          </div>
+        </div>
+        <div style="background:var(--obsidian);color:var(--arch);padding:40px;border-radius:8px;">
+          <div class="mono" style="color:var(--vermilion);margin-bottom:10px;">TRIAL SESSION</div>
+          <h3 style="font-family:var(--display);font-weight:800;font-size:2rem;line-height:1;margin-bottom:14px;">BOOK YOUR FIRST WORKOUT</h3>
+          <p style="color:var(--concrete);font-size:0.94rem;margin-bottom:24px;">DM us on Instagram or walk in during floor hours to experience KK Fitness Gym.</p>
+          <a href="https://www.instagram.com/kkfitnessfit.ghy" target="_blank" rel="noopener" class="btn btn-signal" style="width:100%">Message @kkfitnessfit.ghy</a>
         </div>
       </div>
     </section>
   </main>
 
   <footer>
-    <div class="container">
-      © 2026 KK Fitness Gym, Guwahati · Demo Concept Website
+    <div class="container" style="display:flex;justify-content:space-between;width:100%;flex-wrap:wrap;gap:12px;">
+      <span class="mono">© 2026 KK FITNESS GYM · GUWAHATI</span>
+      <span class="mono">DEMO CONCEPT</span>
     </div>
   </footer>
 </body>
