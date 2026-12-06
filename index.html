@@ -31,11 +31,11 @@
   </script>
   <style>
     :root {
-      --obsidian: #592C24;
-      --charcoal: #592C24;
-      --arch: #F6EBD8;
-      --concrete: #F6EBD8;
-      --concrete-dark: #592C24;
+      --obsidian: #F6EBD8;
+      --charcoal: #F6EBD8;
+      --arch: #F8CC42;
+      --concrete: #BBCEF5;
+      --concrete-dark: #BBCEF5;
       --signal: #F8CC42;
       --signal-ink: #F8CC42;
       --line-d: rgba(246, 235, 216, 0.12);
@@ -62,7 +62,7 @@
     /* Header */
     header {
       position: fixed; top: 0; left: 0; right: 0; z-index: 60;
-      background: rgba(89, 44, 36, 0.82);
+      background: rgba(246, 235, 216, 0.82);
       backdrop-filter: blur(14px);
       border-bottom: 1px solid var(--line-d);
     }
@@ -197,7 +197,7 @@
     /* Modal */
     .modal-backdrop {
       position: fixed; inset: 0; z-index: 120;
-      background: rgba(89, 44, 36, 0.82); backdrop-filter: blur(8px);
+      background: rgba(246, 235, 216, 0.82); backdrop-filter: blur(8px);
       display: none; place-items: center; padding: 20px;
     }
     .modal-backdrop.open { display: grid; }
@@ -223,7 +223,7 @@
     }
       .hero { position: relative; overflow: hidden; }
     .hero-video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 0; filter: grayscale(35%) contrast(1.08); }
-    .hero-overlay { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(89, 44, 36, 0.68) 0%, rgba(89, 44, 36, 0.86) 100%); z-index: 1; }
+    .hero-overlay { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(246, 235, 216, 0.68) 0%, rgba(246, 235, 216, 0.86) 100%); z-index: 1; }
     .hero > .container { position: relative; z-index: 2; }
   </style>
 </head>
