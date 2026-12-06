@@ -1,4 +1,4 @@
-<!doctype html>
+﻿<!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8" />
@@ -31,15 +31,15 @@
   </script>
   <style>
     :root {
-      --obsidian: #0b0b0c;
-      --charcoal: #151517;
+      --obsidian: #0a1628;
+      --charcoal: #11223d;
       --arch: #f4f3ef;
       --concrete: #9a9a95;
       --concrete-dark: #575753;
-      --signal: #ff4b2b;
-      --signal-ink: #c9341a;
+      --signal: #f59e0b;
+      --signal-ink: #1d4ed8;
       --line-d: rgba(244, 243, 239, 0.12);
-      --line-l: rgba(11, 11, 12, 0.14);
+      --line-l: rgba(10, 22, 40, 0.14);
       --display: "Archivo", sans-serif;
       --sans: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
       --mono: "JetBrains Mono", monospace;
@@ -62,13 +62,13 @@
     /* Header */
     header {
       position: fixed; top: 0; left: 0; right: 0; z-index: 60;
-      background: rgba(11, 11, 12, 0.82);
+      background: rgba(10, 22, 40, 0.82);
       backdrop-filter: blur(14px);
       border-bottom: 1px solid var(--line-d);
     }
     .nav { display: flex; align-items: center; justify-content: space-between; height: 68px; }
     .brand { display: flex; align-items: center; gap: 12px; }
-    .brand-logo { width: 38px; height: 38px; border-radius: 6px; object-fit: cover; border: 1px solid rgba(255, 75, 43, 0.6); }
+    .brand-logo { width: 38px; height: 38px; border-radius: 6px; object-fit: cover; border: 1px solid rgba(245, 158, 11, 0.6); }
     .brand-title { font-family: var(--display); font-weight: 900; font-size: 1.05rem; letter-spacing: -0.02em; }
     .nav-links { display: flex; gap: 28px; color: var(--concrete); }
     .nav-links a { transition: color 0.2s; }
@@ -78,7 +78,7 @@
       font-family: var(--mono); font-size: 0.72rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase;
       border-radius: 3px; transition: background 0.2s, transform 0.2s;
     }
-    .nav-cta:hover { background: #e03e20; transform: translateY(-1px); }
+    .nav-cta:hover { background: #d97706; transform: translateY(-1px); }
 
     /* Hero */
     .hero {
@@ -88,7 +88,7 @@
       position: relative;
       border-bottom: 1px solid var(--line-d);
       background:
-        radial-gradient(circle at 85% 18%, rgba(255, 75, 43, 0.14), transparent 42%),
+        radial-gradient(circle at 85% 18%, rgba(245, 158, 11, 0.14), transparent 42%),
         linear-gradient(to right, rgba(255, 255, 255, 0.025) 1px, transparent 1px),
         linear-gradient(to bottom, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
       background-size: auto, 72px 72px, 72px 72px;
@@ -120,7 +120,7 @@
       transition: all 0.25s var(--ease);
     }
     .btn-signal { background: var(--signal); color: #fff; }
-    .btn-signal:hover { background: #e03e20; transform: translateY(-2px); }
+    .btn-signal:hover { background: #d97706; transform: translateY(-2px); }
     .btn-ghost { border: 1px solid var(--line-d); color: var(--arch); }
     .btn-ghost:hover { border-color: var(--arch); }
     .btn-dark { background: var(--obsidian); color: var(--arch); }
@@ -180,7 +180,7 @@
     .final-cta {
       padding: clamp(96px, 12vw, 160px) 0;
       text-align: center;
-      background: radial-gradient(circle at center, rgba(255, 75, 43, 0.14), transparent 55%);
+      background: radial-gradient(circle at center, rgba(245, 158, 11, 0.14), transparent 55%);
     }
     .final-cta h2 {
       font-family: var(--display); font-weight: 900;
@@ -197,7 +197,7 @@
     /* Modal */
     .modal-backdrop {
       position: fixed; inset: 0; z-index: 120;
-      background: rgba(11, 11, 12, 0.82); backdrop-filter: blur(8px);
+      background: rgba(10, 22, 40, 0.82); backdrop-filter: blur(8px);
       display: none; place-items: center; padding: 20px;
     }
     .modal-backdrop.open { display: grid; }
